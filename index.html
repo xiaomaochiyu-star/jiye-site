@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>集页成稿 — 网页资料交付助手 | Chrome 扩展</title>
+  <style>
+    :root { --primary:#3B82F6; --accent:#22D3EE; --bg:#F8FAFC; --text:#0F172A; --sub:#475569; --border:#E2E8F0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:960px; margin:0 auto; padding:32px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .brand { font-size:20px; font-weight:700; display:flex; align-items:center; gap:8px; }
+    .dot { width:10px; height:10px; border-radius:999px; background:linear-gradient(135deg,var(--primary),var(--accent)); }
+    nav a { color:var(--sub); text-decoration:none; margin-left:18px; font-size:14px; }
+    .hero { padding:48px 0 36px; text-align:center; }
+    .hero h1 { font-size:34px; margin:0 0 12px; }
+    .hero p { color:var(--sub); max-width:680px; margin:0 auto 24px; font-size:16px; }
+    .cta-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:11px 22px; border-radius:10px; text-decoration:none; font-weight:600; font-size:15px; border:1px solid var(--border); background:#fff; color:var(--text); }
+    .btn-primary { background:var(--primary); color:#fff; border-color:var(--primary); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:28px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:16px; }
+    .card p { margin:0; color:var(--sub); font-size:14px; }
+    .pricing { margin-top:40px; background:#fff; border:1px solid var(--border); border-radius:14px; padding:28px; text-align:center; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); text-align:center; color:var(--sub); font-size:13px; }
+    footer a { color:var(--primary); text-decoration:none; margin:0 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span><span>集页成稿 JiyeChenggao</span></div>
+      <nav>
+        <a href="#features">核心功能</a>
+        <a href="#pricing">授权方案</a>
+        <a href="./privacy.html">隐私政策</a>
+        <a href="./terms.html">服务条款</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>把多个网页资料整理成可交付文档</h1>
+      <p>面向文档整理、咨询、采购、销售与技术资料人员的 Chrome 侧边栏效率扩展：收集多网页文字、表格与图片，本地去重编辑并标注来源，一键导出可编辑的 Word (.docx)、Excel (.xlsx) 与 Markdown。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://chromewebstore.google.com" target="_blank" rel="noreferrer">安装 Chrome 扩展</a>
+        <a class="btn" href="#pricing">获取 Pro 激活码</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>多方式网页采集</h3>
+        <p>支持划词右键加入、正文智能去噪提取、交互式表格点选以及图片本地保存，自动记录网页标题、来源网址与采集时间。</p>
+      </div>
+      <div class="card">
+        <h3>本地整理与去重</h3>
+        <p>无需登录与外部服务器，默认本地 IndexedDB 保存；支持完全重复文字与相同网址检测、原文/编辑切换、用户分析独立记录。</p>
+      </div>
+      <div class="card">
+        <h3>真实可编辑导出</h3>
+        <p>内置通用资料汇编、产品参数对比、客户需求清单三种模板，导出真实 .docx（嵌入本地图片与中文雅黑字体）、防公式注入 .xlsx 与 .md。</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2 style="margin:0 0 8px;">集页成稿 Pro — 一次性买断授权</h2>
+      <p style="color:var(--sub); margin:0 0 16px;">基础采集、编辑、去重、备份恢复与三格式导出永久免费；Pro 授权用于支持后续 AI 批量整理与高级交付模板。付款后由 Creem 自动颁发 License Key 激活码。</p>
+      <div style="font-size:28px; font-weight:700; color:var(--primary); margin-bottom:16px;">$12.90 <span style="font-size:14px; color:var(--sub); font-weight:400;">一次性买断</span></div>
+      <!-- 在 Creem 创建商品后将下面 href 替换为你的 Creem Checkout URL -->
+      <a class="btn btn-primary" data-creem-checkout="true" href="https://www.creem.io" target="_blank" rel="noreferrer">前往 Creem 购买激活码</a>
+    </section>
+
+    <footer>
+      <div>© 2026 集页成稿 (JiyeChenggao) · 联系支持：507800826@qq.com</div>
+      <div style="margin-top:6px;">
+        <a href="./privacy.html">隐私政策 Privacy Policy</a>
+        <a href="./terms.html">服务条款与退款政策 Terms &amp; Refund</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
